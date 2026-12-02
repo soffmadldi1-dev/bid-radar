@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 19:25:42",
+  "updated_at": "2026-12-03 02:15:47",
   "keywords": [
     "취업",
     "관광",
@@ -14,123 +14,8 @@
     "시스템 구축"
   ],
   "total_fetched": 0,
-  "count": 18,
+  "count": 15,
   "notices": [
-    {
-      "id": "R26BK01784053",
-      "order": "000",
-      "title": "기업인력애로센터 활용 취업지원을 위한 매칭지원센터 운영 민간위탁 용역",
-      "agency": "조달청",
-      "demand_agency": "중소벤처기업진흥공단",
-      "region": "전국·기타",
-      "budget": 1007895296,
-      "notice_no": "R26BK01784053",
-      "notice_date": "2026-10-21 16:56",
-      "close_date": "2026-12-01 10:00",
-      "close_ts": 1796086800,
-      "contract_method": "일반경쟁",
-      "kind": "등록공고",
-      "renotice": false,
-      "prespec_no": "R26BD00284893",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01784053&bidPbancOrd=000",
-      "files": [
-        {
-          "name": "공고서(R26BK01784053 - 000)_국가_단독_차등.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01784053&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "공고서(R26BK01784053 - 000)_국가_단독_차등.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01784053&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "취업"
-      ],
-      "first_seen": "2026-10-22 09:29",
-      "first_seen_ts": 1792628940
-    },
-    {
-      "id": "R26BK01784078",
-      "order": "000",
-      "title": "GKL 카지노 연계 AI 관광 플랫폼 앱 구축 사업",
-      "agency": "그랜드코리아레저(주)",
-      "demand_agency": "그랜드코리아레저(주)",
-      "region": "전국·기타",
-      "budget": 994000000,
-      "notice_no": "R26BK01784078",
-      "notice_date": "2026-10-21 15:32",
-      "close_date": "2026-12-01 11:00",
-      "close_ts": 1796090400,
-      "contract_method": "제한경쟁",
-      "kind": "등록공고",
-      "renotice": false,
-      "prespec_no": "R26BD00284200",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01784078&bidPbancOrd=000",
-      "files": [
-        {
-          "name": "1-2. 제안요청서(카지노 연계 AI 관광 플랫폼 앱 구축).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01784078&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-          "rfp": true
-        },
-        {
-          "name": "1-1. 입찰공고문(카지노 연계 AI 관광 플랫폼 앱 구축).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01784078&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "1-1. 입찰공고문(카지노 연계 AI 관광 플랫폼 앱 구축).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01784078&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-10-22 09:29",
-      "first_seen_ts": 1792628940
-    },
-    {
-      "id": "R26BK01784650",
-      "order": "000",
-      "title": "2027 관광산업 통합교육플랫폼 서비스 운영",
-      "agency": "한국관광공사",
-      "demand_agency": "한국관광공사",
-      "region": "전국·기타",
-      "budget": 479510000,
-      "notice_no": "R26BK01784650",
-      "notice_date": "2026-10-21 17:34",
-      "close_date": "2026-12-01 15:00",
-      "close_ts": 1796104800,
-      "contract_method": "제한경쟁",
-      "kind": "등록공고",
-      "renotice": false,
-      "prespec_no": "R26BD00284529",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01784650&bidPbancOrd=000",
-      "files": [
-        {
-          "name": "2. 제안요청서(2027 관광산업 통합교육플랫폼 서비스 운영).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01784650&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-          "rfp": true
-        },
-        {
-          "name": "1. 입찰공고문(2027 관광산업 통합교육플랫폼 서비스 운영).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01784650&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "상생결제시스템안내문.pptx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01784650&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-10-22 09:29",
-      "first_seen_ts": 1792628940
-    },
     {
       "id": "R26BK01817098",
       "order": "000",
