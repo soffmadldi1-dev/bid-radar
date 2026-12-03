@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 02:17:04",
+  "updated_at": "2026-12-04 06:22:55",
   "keywords": [
     "취업",
     "관광",
@@ -11,6 +11,209 @@
   "total_fetched": 4000,
   "count": 126,
   "prespecs": [
+    {
+      "id": "R26BD00310306",
+      "title": "2026년 기준 관광산업조사 용역",
+      "agency": "한국문화관광연구원",
+      "demand_agency": "한국문화관광연구원",
+      "region": "전국·기타",
+      "budget": 1050000000,
+      "notice_no": "R26BD00310306",
+      "notice_date": "2026-12-02 14:47",
+      "notice_ts": 1796190449,
+      "close_date": "2026-12-07 23:59",
+      "close_ts": 1796655540,
+      "delivery_date": "2027-11-30 00:00",
+      "officer": "박상준 02-2669-6972",
+      "bid_nos": "R26BK01873473",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310306&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310306&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 3",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310306&fileType=BFDTL&fileSeq=3",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-04 06:22",
+      "first_seen_ts": 1796332920
+    },
+    {
+      "id": "R26BD00310136",
+      "title": "2027년 주요정보통신기반시설 및 ISMS취약점 분석평가 컨설팅 용역",
+      "agency": "전남대학교병원",
+      "demand_agency": "전남대학교병원",
+      "region": "전남",
+      "budget": 150000000,
+      "notice_no": "R26BD00310136",
+      "notice_date": "2026-12-02 11:15",
+      "notice_ts": 1796177742,
+      "close_date": "2026-12-07 23:59",
+      "close_ts": 1796655540,
+      "delivery_date": "",
+      "officer": "정찬영 062-220-5071",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310136&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "컨설팅"
+      ],
+      "first_seen": "2026-12-04 06:22",
+      "first_seen_ts": 1796332920
+    },
+    {
+      "id": "R26BD00310120",
+      "title": "연암대학교 충청남도 지역성장 인재양성체계(앵커) 사업 지역성장 기여도 기반 성과관리 고도화 및 운영업체 선정",
+      "agency": "연암대학교 산학협력단",
+      "demand_agency": "연암대학교 산학협력단",
+      "region": "전국·기타",
+      "budget": 180000000,
+      "notice_no": "R26BD00310120",
+      "notice_date": "2026-12-02 10:57",
+      "notice_ts": 1796176658,
+      "close_date": "2026-12-07 23:59",
+      "close_ts": 1796655540,
+      "delivery_date": "2027-02-28 00:00",
+      "officer": "김진영 041-580-1117",
+      "bid_nos": "R26BK01872660",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310120&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310120&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "인재양성"
+      ],
+      "first_seen": "2026-12-04 06:22",
+      "first_seen_ts": 1796332920
+    },
+    {
+      "id": "R26BD00310005",
+      "title": "2027년 소방청 소통홍보 컨설팅 용역",
+      "agency": "조달청 대전지방조달청",
+      "demand_agency": "소방청",
+      "region": "대전",
+      "budget": 150522000,
+      "notice_no": "R26BD00310005",
+      "notice_date": "2026-12-02 09:15",
+      "notice_ts": 1796170524,
+      "close_date": "2026-12-07 23:59",
+      "close_ts": 1796655540,
+      "delivery_date": "2027-12-31 00:00",
+      "officer": "곽중훈 070-4056-8391",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310005&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "컨설팅"
+      ],
+      "first_seen": "2026-12-04 06:22",
+      "first_seen_ts": 1796332920
+    },
+    {
+      "id": "R26BD00309938",
+      "title": "2026 지역상권 육성사업 서귀포 중심상가 글로컬 관광·체험 콘텐츠 기획 및 공간연출",
+      "agency": "주식회사 제주애퐁당",
+      "demand_agency": "주식회사 제주애퐁당",
+      "region": "제주",
+      "budget": 1095000000,
+      "notice_no": "R26BD00309938",
+      "notice_date": "2026-12-01 20:53",
+      "notice_ts": 1796126006,
+      "close_date": "2026-12-06 23:59",
+      "close_ts": 1796569140,
+      "delivery_date": "2027-03-22 00:00",
+      "officer": "오정엽",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309938&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309938&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 3",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309938&fileType=BFDTL&fileSeq=3",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 4",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309938&fileType=BFDTL&fileSeq=4",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-04 06:22",
+      "first_seen_ts": 1796332920
+    },
+    {
+      "id": "R26BD00309759",
+      "title": "2026년 찾아가는 학교 컨설팅 성과교류회 및 최종평가 기획 운영",
+      "agency": "한국과학창의재단",
+      "demand_agency": "한국과학창의재단",
+      "region": "전국·기타",
+      "budget": 150000000,
+      "notice_no": "R26BD00309759",
+      "notice_date": "2026-12-01 17:51",
+      "notice_ts": 1796115074,
+      "close_date": "2026-12-06 23:59",
+      "close_ts": 1796569140,
+      "delivery_date": "2027-02-28 00:00",
+      "officer": "정성용 02-559-8050",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309759&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309759&fileType=BFDTL&fileSeq=3",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "컨설팅"
+      ],
+      "first_seen": "2026-12-04 06:22",
+      "first_seen_ts": 1796332920
+    },
     {
       "id": "R26BD00309242",
       "title": "(2026/27 KSP-IDB 공동컨설팅) 콜롬비아 에너지 전환을 위한 국가 플랫폼 구축 준비 지원",
@@ -256,7 +459,7 @@
       "close_ts": 1796223540,
       "delivery_date": "2027-01-29 00:00",
       "officer": "김도희 062-230-6312",
-      "bid_nos": "",
+      "bid_nos": "R26BK01877953",
       "files": [
         {
           "name": "첨부파일 1",
@@ -284,7 +487,7 @@
       "close_ts": 1796223540,
       "delivery_date": "2027-02-26 00:00",
       "officer": "임영은",
-      "bid_nos": "",
+      "bid_nos": "R26BK01878017",
       "files": [
         {
           "name": "첨부파일 1",
@@ -664,7 +867,7 @@
       "close_ts": 1795767720,
       "delivery_date": "",
       "officer": "김성희 055-722-4532",
-      "bid_nos": "R26BK01858981",
+      "bid_nos": "R26BK01858981,R26BK01875956",
       "files": [
         {
           "name": "첨부파일 1",
@@ -3717,203 +3920,6 @@
       ],
       "first_seen": "2026-11-05 11:11",
       "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00294528",
-      "title": "2027년 문화체육관광부 언론스크랩 모니터링 대행 용역",
-      "agency": "조달청 대전지방조달청",
-      "demand_agency": "문화체육관광부",
-      "region": "대전",
-      "budget": 144699080,
-      "notice_no": "R26BD00294528",
-      "notice_date": "2026-11-03 18:33",
-      "notice_ts": 1793698388,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "2027-12-31 00:00",
-      "officer": "정재민 070-4056-8385",
-      "bid_nos": "",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294528&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-11-04 11:01",
-      "first_seen_ts": 1793757660
-    },
-    {
-      "id": "R26BD00294435",
-      "title": "인도네시아 수마트라 팜유 부산물 자원화 시설 개발사업_성상조사 및 현지 기술 컨설팅",
-      "agency": "(주)포스코이앤씨",
-      "demand_agency": "(주)포스코이앤씨",
-      "region": "전국·기타",
-      "budget": 59950000,
-      "notice_no": "R26BD00294435",
-      "notice_date": "2026-11-03 17:13",
-      "notice_ts": 1793693612,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "2027-08-31 00:00",
-      "officer": "공병수",
-      "bid_nos": "R26BK01818520,R26BK01832190",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294435&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294435&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 3",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294435&fileType=BFDTL&fileSeq=3",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 4",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294435&fileType=BFDTL&fileSeq=4",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 5",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294435&fileType=BFDTL&fileSeq=5",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-04 11:01",
-      "first_seen_ts": 1793757660
-    },
-    {
-      "id": "R26BD00294336",
-      "title": "2027 관광홍보관 하이커 운영 대행",
-      "agency": "한국관광공사",
-      "demand_agency": "한국관광공사",
-      "region": "전국·기타",
-      "budget": 2897562000,
-      "notice_no": "R26BD00294336",
-      "notice_date": "2026-11-03 16:09",
-      "notice_ts": 1793689748,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "2027-12-31 00:00",
-      "officer": "김채은",
-      "bid_nos": "R26BK01817902",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294336&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294336&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 3",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294336&fileType=BFDTL&fileSeq=3",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 4",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294336&fileType=BFDTL&fileSeq=4",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-11-04 11:01",
-      "first_seen_ts": 1793757660
-    },
-    {
-      "id": "R26BD00294322",
-      "title": "2027~2028 군위인재양성원 위탁운영",
-      "agency": "사단법인 군위군교육발전위원회",
-      "demand_agency": "사단법인 군위군교육발전위원회",
-      "region": "전국·기타",
-      "budget": 1300000000,
-      "notice_no": "R26BD00294322",
-      "notice_date": "2026-11-03 16:00",
-      "notice_ts": 1793689215,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "2028-12-31 00:00",
-      "officer": "채상진",
-      "bid_nos": "R26BK01821816",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294322&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "인재양성"
-      ],
-      "first_seen": "2026-11-04 11:01",
-      "first_seen_ts": 1793757660
-    },
-    {
-      "id": "R26BD00294037",
-      "title": "국가망보안체계(N2SF) 변화대응 컨설팅",
-      "agency": "인천국제공항공사",
-      "demand_agency": "인천국제공항공사",
-      "region": "인천",
-      "budget": 1548000000,
-      "notice_no": "R26BD00294037",
-      "notice_date": "2026-11-03 11:10",
-      "notice_ts": 1793671831,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "",
-      "officer": "",
-      "bid_nos": "",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294037&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-03 12:24",
-      "first_seen_ts": 1793676240
-    },
-    {
-      "id": "R26BD00293907",
-      "title": "해외 안전관리 서비스 및 컨설팅 용역",
-      "agency": "한국도로공사",
-      "demand_agency": "한국도로공사",
-      "region": "전국·기타",
-      "budget": 72270000,
-      "notice_no": "R26BD00293907",
-      "notice_date": "2026-11-03 09:16",
-      "notice_ts": 1793665010,
-      "close_date": "2026-11-08 09:30",
-      "close_ts": 1794097800,
-      "delivery_date": "",
-      "officer": "",
-      "bid_nos": "",
-      "files": [],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-03 12:24",
-      "first_seen_ts": 1793676240
     }
   ]
 }

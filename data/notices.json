@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 02:15:47",
+  "updated_at": "2026-12-04 06:21:38",
   "keywords": [
     "취업",
     "관광",
@@ -14,83 +14,8 @@
     "시스템 구축"
   ],
   "total_fetched": 0,
-  "count": 15,
+  "count": 13,
   "notices": [
-    {
-      "id": "R26BK01817098",
-      "order": "000",
-      "title": "2027년 사이버보안관제센터 실시간관제 및 정보보안 컨설팅 용역",
-      "agency": "조달청 인천지방조달청",
-      "demand_agency": "경기도 군포시",
-      "region": "경기",
-      "budget": 253448430,
-      "notice_no": "R26BK01817098",
-      "notice_date": "2026-11-09 14:07",
-      "close_date": "2026-12-02 10:00",
-      "close_ts": 1796173200,
-      "contract_method": "제한경쟁",
-      "kind": "등록공고",
-      "renotice": false,
-      "prespec_no": "R26BD00288630",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01817098&bidPbancOrd=000",
-      "files": [
-        {
-          "name": "입찰공고문(지방,협상,고시이하,서면,1468+6526+1542).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817098&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "입찰공고문(지방,협상,고시이하,서면,1468+6526+1542).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817098&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "공내역서.xlsx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817098&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-10 13:03",
-      "first_seen_ts": 1794283380
-    },
-    {
-      "id": "R26BK01786460",
-      "order": "000",
-      "title": "27년 사이버보안인력양성 교육(수료)생 취업지원 프로그램 운영·고도화",
-      "agency": "조달청",
-      "demand_agency": "한국인터넷진흥원",
-      "region": "전국·기타",
-      "budget": 277400000,
-      "notice_no": "R26BK01786460",
-      "notice_date": "2026-10-22 16:46",
-      "close_date": "2026-12-02 10:00",
-      "close_ts": 1796173200,
-      "contract_method": "일반경쟁",
-      "kind": "등록공고",
-      "renotice": false,
-      "prespec_no": "R26BD00285788",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01786460&bidPbancOrd=000",
-      "files": [
-        {
-          "name": "공고서(국가+협상+자체평가+9999+공동허용+차등).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01786460&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "공고서(국가+협상+자체평가+9999+공동허용+차등).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01786460&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "취업"
-      ],
-      "first_seen": "2026-10-23 09:28",
-      "first_seen_ts": 1792715280
-    },
     {
       "id": "R26BK01787914",
       "order": "000",
