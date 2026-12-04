@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 06:22:55",
+  "updated_at": "2026-12-04 19:57:05",
   "keywords": [
     "취업",
     "관광",
@@ -9,8 +9,188 @@
     "컨설팅"
   ],
   "total_fetched": 4000,
-  "count": 126,
+  "count": 129,
   "prespecs": [
+    {
+      "id": "R26BD00311024",
+      "title": "2027년 인천 스마트관광도시 통합플랫폼 운영 및 유지관리",
+      "agency": "인천관광공사",
+      "demand_agency": "인천관광공사",
+      "region": "인천",
+      "budget": 307564000,
+      "notice_no": "R26BD00311024",
+      "notice_date": "2026-12-03 13:34",
+      "notice_ts": 1796272460,
+      "close_date": "2026-12-06 23:59",
+      "close_ts": 1796569140,
+      "delivery_date": "2027-12-31 00:00",
+      "officer": "김유진",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311024&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311024&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-04 19:57",
+      "first_seen_ts": 1796381820
+    },
+    {
+      "id": "R26BD00310970",
+      "title": "제10회 신기술·첨단산업분야 인재양성 컨퍼런스 대행 용역",
+      "agency": "한국기술교육대학교",
+      "demand_agency": "한국기술교육대학교",
+      "region": "전국·기타",
+      "budget": 74900000,
+      "notice_no": "R26BD00310970",
+      "notice_date": "2026-12-03 11:38",
+      "notice_ts": 1796265515,
+      "close_date": "2026-12-08 23:59",
+      "close_ts": 1796741940,
+      "delivery_date": "2027-02-05 00:00",
+      "officer": "김현준 041-560-2550",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310970&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310970&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "인재양성"
+      ],
+      "first_seen": "2026-12-04 19:57",
+      "first_seen_ts": 1796381820
+    },
+    {
+      "id": "R26BD00310950",
+      "title": "2026년 관광특구 평가를 위한 기초 데이터 분석 및 GIS 정보 구축",
+      "agency": "한국문화관광연구원",
+      "demand_agency": "한국문화관광연구원",
+      "region": "전국·기타",
+      "budget": 55000000,
+      "notice_no": "R26BD00310950",
+      "notice_date": "2026-12-03 11:19",
+      "notice_ts": 1796264397,
+      "close_date": "2026-12-08 23:59",
+      "close_ts": 1796741940,
+      "delivery_date": "2027-03-19 00:00",
+      "officer": "박상준 02-2669-6972",
+      "bid_nos": "R26BK01876343",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310950&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310950&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 3",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310950&fileType=BFDTL&fileSeq=3",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-04 19:57",
+      "first_seen_ts": 1796381820
+    },
+    {
+      "id": "R26BD00310805",
+      "title": "2027년 IBK TNFD 보고서 발간 컨설팅",
+      "agency": "중소기업은행",
+      "demand_agency": "중소기업은행",
+      "region": "전국·기타",
+      "budget": 69300000,
+      "notice_no": "R26BD00310805",
+      "notice_date": "2026-12-03 09:30",
+      "notice_ts": 1796257855,
+      "close_date": "2026-12-08 23:59",
+      "close_ts": 1796741940,
+      "delivery_date": "2027-06-30 00:00",
+      "officer": "박준우",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310805&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310805&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 3",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310805&fileType=BFDTL&fileSeq=3",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 4",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310805&fileType=BFDTL&fileSeq=4",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "컨설팅"
+      ],
+      "first_seen": "2026-12-04 19:57",
+      "first_seen_ts": 1796381820
+    },
+    {
+      "id": "R26BD00310554",
+      "title": "동아보건대학교 혁신과제 성과관리 및 환류체계 고도화 컨설팅 용역",
+      "agency": "동아보건대학교",
+      "demand_agency": "동아보건대학교",
+      "region": "전국·기타",
+      "budget": 108900000,
+      "notice_no": "R26BD00310554",
+      "notice_date": "2026-12-02 18:08",
+      "notice_ts": 1796202506,
+      "close_date": "2026-12-05 23:59",
+      "close_ts": 1796482740,
+      "delivery_date": "",
+      "officer": "박수정 061-470-1620",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310554&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310554&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "컨설팅"
+      ],
+      "first_seen": "2026-12-04 19:57",
+      "first_seen_ts": 1796381820
+    },
     {
       "id": "R26BD00310306",
       "title": "2026년 기준 관광산업조사 용역",
@@ -581,7 +761,7 @@
       "close_ts": 1796050740,
       "delivery_date": "",
       "officer": "조은성 053-803-3086",
-      "bid_nos": "",
+      "bid_nos": "R26BK01880669",
       "files": [
         {
           "name": "첨부파일 1",
@@ -636,7 +816,7 @@
       "close_ts": 1795964340,
       "delivery_date": "2027-12-31 00:00",
       "officer": "이푸름 054-870-6129",
-      "bid_nos": "",
+      "bid_nos": "R26BK01879495",
       "files": [
         {
           "name": "첨부파일 1",
@@ -3851,72 +4031,6 @@
       "files": [],
       "matched": [
         "컨설팅"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00295113",
-      "title": "서천군 관광지 및 소규모 공공하수처리시설 관리대행 용역",
-      "agency": "충청남도 서천군 상하수도사업소",
-      "demand_agency": "충청남도 서천군 상하수도사업소",
-      "region": "충남",
-      "budget": 9364831270,
-      "notice_no": "R26BD00295113",
-      "notice_date": "2026-11-04 17:39",
-      "notice_ts": 1793781543,
-      "close_date": "2026-11-09 23:59",
-      "close_ts": 1794236340,
-      "delivery_date": "2031-12-31 00:00",
-      "officer": "서지우",
-      "bid_nos": "R26BK01820656",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00295113&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00295113&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 3",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00295113&fileType=BFDTL&fileSeq=3",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00295007",
-      "title": "대구 지역성장 인재양성체계(앵커) 실행체계 및 성과관리 고도화 용역",
-      "agency": "재단법인 대구테크노파크",
-      "demand_agency": "재단법인 대구테크노파크",
-      "region": "대구",
-      "budget": 159053000,
-      "notice_no": "R26BD00295007",
-      "notice_date": "2026-11-04 16:11",
-      "notice_ts": 1793776279,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "",
-      "officer": "이정혁 053-757-4145",
-      "bid_nos": "R26BK01817448",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00295007&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "인재양성"
       ],
       "first_seen": "2026-11-05 11:11",
       "first_seen_ts": 1793844660
