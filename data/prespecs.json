@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 19:57:05",
+  "updated_at": "2026-12-05 12:22:50",
   "keywords": [
     "취업",
     "관광",
@@ -9,8 +9,36 @@
     "컨설팅"
   ],
   "total_fetched": 4000,
-  "count": 129,
+  "count": 121,
   "prespecs": [
+    {
+      "id": "R26BD00311221",
+      "title": "2027~2028년 충주체험관광센터 청소경비 관리 용역",
+      "agency": "재단법인 충주문화관광재단",
+      "demand_agency": "재단법인 충주문화관광재단",
+      "region": "충북",
+      "budget": 641070000,
+      "notice_no": "R26BD00311221",
+      "notice_date": "2026-12-03 16:11",
+      "notice_ts": 1796281897,
+      "close_date": "2026-12-08 23:59",
+      "close_ts": 1796741940,
+      "delivery_date": "2028-12-31 00:00",
+      "officer": "위슬기 043-723-1343",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311221&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-05 12:22",
+      "first_seen_ts": 1796440920
+    },
     {
       "id": "R26BD00311024",
       "title": "2027년 인천 스마트관광도시 통합플랫폼 운영 및 유지관리",
@@ -3830,210 +3858,6 @@
       ],
       "first_seen": "2026-11-06 11:15",
       "first_seen_ts": 1793931300
-    },
-    {
-      "id": "R26BD00295265",
-      "title": "2026년 사법부 정보시스템 보안컨설팅 사업",
-      "agency": "조달청 서울지방조달청",
-      "demand_agency": "대법원",
-      "region": "서울",
-      "budget": 556955720,
-      "notice_no": "R26BD00295265",
-      "notice_date": "2026-11-05 09:20",
-      "notice_ts": 1793838000,
-      "close_date": "2026-11-10 23:59",
-      "close_ts": 1794322740,
-      "delivery_date": "",
-      "officer": "이혜민 070-4056-8738",
-      "bid_nos": "",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00295265&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00295238",
-      "title": "2027년도 LH 건설현장 안전컨설팅(경기북부1권-고양 등)",
-      "agency": "한국토지주택공사",
-      "demand_agency": "한국토지주택공사",
-      "region": "전국·기타",
-      "budget": 942172000,
-      "notice_no": "R26BD00295238",
-      "notice_date": "2026-11-04 23:42",
-      "notice_ts": 1793803322,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "",
-      "officer": "",
-      "bid_nos": "",
-      "files": [],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00295232",
-      "title": "2027년도 LH 건설현장 안전컨설팅(인천권)",
-      "agency": "한국토지주택공사",
-      "demand_agency": "한국토지주택공사",
-      "region": "전국·기타",
-      "budget": 940467000,
-      "notice_no": "R26BD00295232",
-      "notice_date": "2026-11-04 23:41",
-      "notice_ts": 1793803297,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "",
-      "officer": "",
-      "bid_nos": "",
-      "files": [],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00295231",
-      "title": "2027년도 LH 건설현장 안전컨설팅(호남권)",
-      "agency": "한국토지주택공사",
-      "demand_agency": "한국토지주택공사",
-      "region": "전국·기타",
-      "budget": 444554000,
-      "notice_no": "R26BD00295231",
-      "notice_date": "2026-11-04 23:41",
-      "notice_ts": 1793803294,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "",
-      "officer": "",
-      "bid_nos": "",
-      "files": [],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00295228",
-      "title": "2027년도 LH 건설현장 안전컨설팅(영남권)",
-      "agency": "한국토지주택공사",
-      "demand_agency": "한국토지주택공사",
-      "region": "전국·기타",
-      "budget": 1066021000,
-      "notice_no": "R26BD00295228",
-      "notice_date": "2026-11-04 23:41",
-      "notice_ts": 1793803281,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "",
-      "officer": "",
-      "bid_nos": "",
-      "files": [],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00295227",
-      "title": "2027년도 LH 건설현장 안전컨설팅(서울강원권)",
-      "agency": "한국토지주택공사",
-      "demand_agency": "한국토지주택공사",
-      "region": "전국·기타",
-      "budget": 442673000,
-      "notice_no": "R26BD00295227",
-      "notice_date": "2026-11-04 23:41",
-      "notice_ts": 1793803278,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "",
-      "officer": "",
-      "bid_nos": "",
-      "files": [],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00295224",
-      "title": "2027년도 LH 건설현장 안전컨설팅(경기남부권)",
-      "agency": "한국토지주택공사",
-      "demand_agency": "한국토지주택공사",
-      "region": "전국·기타",
-      "budget": 1588345000,
-      "notice_no": "R26BD00295224",
-      "notice_date": "2026-11-04 23:41",
-      "notice_ts": 1793803268,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "",
-      "officer": "",
-      "bid_nos": "",
-      "files": [],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00295222",
-      "title": "2027년도 LH 건설현장 안전컨설팅(충청권)",
-      "agency": "한국토지주택공사",
-      "demand_agency": "한국토지주택공사",
-      "region": "전국·기타",
-      "budget": 985919000,
-      "notice_no": "R26BD00295222",
-      "notice_date": "2026-11-04 23:41",
-      "notice_ts": 1793803263,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "",
-      "officer": "",
-      "bid_nos": "",
-      "files": [],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
-    },
-    {
-      "id": "R26BD00295217",
-      "title": "2027년도 LH 건설현장 안전컨설팅(경기북부2권-남양주 등)",
-      "agency": "한국토지주택공사",
-      "demand_agency": "한국토지주택공사",
-      "region": "전국·기타",
-      "budget": 1329735000,
-      "notice_no": "R26BD00295217",
-      "notice_date": "2026-11-04 23:40",
-      "notice_ts": 1793803249,
-      "close_date": "2026-11-08 23:59",
-      "close_ts": 1794149940,
-      "delivery_date": "",
-      "officer": "",
-      "bid_nos": "",
-      "files": [],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-05 11:11",
-      "first_seen_ts": 1793844660
     }
   ]
 }
