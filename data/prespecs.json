@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 12:00:15",
+  "updated_at": "2026-12-07 12:04:20",
   "keywords": [
     "취업",
     "관광",
@@ -9,8 +9,64 @@
     "컨설팅"
   ],
   "total_fetched": 4000,
-  "count": 112,
+  "count": 109,
   "prespecs": [
+    {
+      "id": "R26BD00311426",
+      "title": "2027~2028년 간현관광지 유인경비 용역",
+      "agency": "원주시 시설관리공단",
+      "demand_agency": "원주시 시설관리공단",
+      "region": "강원",
+      "budget": 180991000,
+      "notice_no": "R26BD00311426",
+      "notice_date": "2026-12-03 18:17",
+      "notice_ts": 1796289475,
+      "close_date": "2026-12-06 23:59",
+      "close_ts": 1796569140,
+      "delivery_date": "2028-12-31 00:00",
+      "officer": "이지형 033-749-1728",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311426&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-07 12:04",
+      "first_seen_ts": 1796612640
+    },
+    {
+      "id": "R26BD00311283",
+      "title": "N2SF전환 및 사이버보안 실태평가 개선 컨설팅",
+      "agency": "조달청 부산지방조달청",
+      "demand_agency": "주택도시보증공사",
+      "region": "부산",
+      "budget": 159927940,
+      "notice_no": "R26BD00311283",
+      "notice_date": "2026-12-03 16:50",
+      "notice_ts": 1796284257,
+      "close_date": "2026-12-08 23:59",
+      "close_ts": 1796741940,
+      "delivery_date": "",
+      "officer": "윤태영 070-4056-6581",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311283&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "컨설팅"
+      ],
+      "first_seen": "2026-12-07 12:04",
+      "first_seen_ts": 1796612640
+    },
     {
       "id": "R26BD00311221",
       "title": "2027~2028년 충주체험관광센터 청소경비 관리 용역",
@@ -200,7 +256,7 @@
       "close_ts": 1796482740,
       "delivery_date": "",
       "officer": "박수정 061-470-1620",
-      "bid_nos": "",
+      "bid_nos": "R26BK01876276",
       "files": [
         {
           "name": "첨부파일 1",
@@ -359,8 +415,8 @@
       "close_date": "2026-12-06 23:59",
       "close_ts": 1796569140,
       "delivery_date": "2027-03-22 00:00",
-      "officer": "오정엽",
-      "bid_nos": "",
+      "officer": "오정엽 064-753-3340",
+      "bid_nos": "R26BK01882853",
       "files": [
         {
           "name": "첨부파일 1",
@@ -3411,156 +3467,6 @@
       ],
       "first_seen": "2026-11-08 10:12",
       "first_seen_ts": 1794100320
-    },
-    {
-      "id": "R26BD00296569",
-      "title": "삼사해상공원 관광기반시설 확충사업 기본 및 실시설계용역",
-      "agency": "경상북도 영덕군",
-      "demand_agency": "경상북도 영덕군",
-      "region": "경북",
-      "budget": 414180000,
-      "notice_no": "R26BD00296569",
-      "notice_date": "2026-11-06 19:57",
-      "notice_ts": 1793962635,
-      "close_date": "2026-11-11 23:59",
-      "close_ts": 1794409140,
-      "delivery_date": "",
-      "officer": "김찬미",
-      "bid_nos": "R26BK01834394",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296569&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296569&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-11-07 10:44",
-      "first_seen_ts": 1794015840
-    },
-    {
-      "id": "R26BD00296562",
-      "title": "2027년 통영시 관광 통합플랫폼 유지관리 용역",
-      "agency": "경상남도 통영시",
-      "demand_agency": "경상남도 통영시",
-      "region": "경남",
-      "budget": 46940000,
-      "notice_no": "R26BD00296562",
-      "notice_date": "2026-11-06 19:31",
-      "notice_ts": 1793961070,
-      "close_date": "2026-11-11 23:59",
-      "close_ts": 1794409140,
-      "delivery_date": "2027-12-31 00:00",
-      "officer": "유혜경",
-      "bid_nos": "R26BK01828036",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296562&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-11-07 10:44",
-      "first_seen_ts": 1794015840
-    },
-    {
-      "id": "R26BD00296491",
-      "title": "2027년 스마트팜 현장실습형 교육(입문.활용.취업연계) 운영",
-      "agency": "한국농업기술진흥원",
-      "demand_agency": "한국농업기술진흥원",
-      "region": "전국·기타",
-      "budget": 290000000,
-      "notice_no": "R26BD00296491",
-      "notice_date": "2026-11-06 18:02",
-      "notice_ts": 1793955753,
-      "close_date": "2026-11-11 23:59",
-      "close_ts": 1794409140,
-      "delivery_date": "2027-09-30 00:00",
-      "officer": "차은희 063-919-1255",
-      "bid_nos": "R26BK01830212",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296491&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "취업"
-      ],
-      "first_seen": "2026-11-07 10:44",
-      "first_seen_ts": 1794015840
-    },
-    {
-      "id": "R26BD00296319",
-      "title": "2027-2028 아트코리아랩 비즈센터 시설관리 및 컨설팅 등 프로그램 운영",
-      "agency": "조달청 서울지방조달청",
-      "demand_agency": "예술경영지원센터",
-      "region": "서울",
-      "budget": 544414000,
-      "notice_no": "R26BD00296319",
-      "notice_date": "2026-11-06 15:56",
-      "notice_ts": 1793948177,
-      "close_date": "2026-11-11 23:59",
-      "close_ts": 1794409140,
-      "delivery_date": "2028-12-31 00:00",
-      "officer": "장기순 02-590-8884",
-      "bid_nos": "R26BK01826463",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296319&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-07 10:44",
-      "first_seen_ts": 1794015840
-    },
-    {
-      "id": "R26BD00296141",
-      "title": "(동의대학교 산학협력단) 2026학년도 동계「취업 Ready-Up PLUS 캠프」운영",
-      "agency": "동의대학교 산학협력단",
-      "demand_agency": "동의대학교 산학협력단",
-      "region": "전국·기타",
-      "budget": 64873600,
-      "notice_no": "R26BD00296141",
-      "notice_date": "2026-11-06 13:42",
-      "notice_ts": 1793940154,
-      "close_date": "2026-11-11 23:59",
-      "close_ts": 1794409140,
-      "delivery_date": "2027-01-15 00:00",
-      "officer": "서지웅 051-890-2402",
-      "bid_nos": "R26BK01826621",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296141&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00296141&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "취업"
-      ],
-      "first_seen": "2026-11-07 10:44",
-      "first_seen_ts": 1794015840
     }
   ]
 }
