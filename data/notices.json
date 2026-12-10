@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:28:44",
+  "updated_at": "2026-12-10 19:11:06",
   "keywords": [
     "취업",
     "관광",
@@ -14,112 +14,8 @@
     "시스템 구축"
   ],
   "total_fetched": 0,
-  "count": 10,
+  "count": 7,
   "notices": [
-    {
-      "id": "R26BK01797157",
-      "order": "000",
-      "title": "무등산 춘설차밭 특화경관 및 관광콘텐츠 구축 용역",
-      "agency": "전남광주통합특별시 동구",
-      "demand_agency": "전남광주통합특별시 동구",
-      "region": "전남",
-      "budget": 4000000000,
-      "notice_no": "R26BK01797157",
-      "notice_date": "2026-10-28 16:58",
-      "close_date": "2026-12-08 17:00",
-      "close_ts": 1796716800,
-      "contract_method": "일반경쟁",
-      "kind": "등록공고",
-      "renotice": false,
-      "prespec_no": "R26BD00278640",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01797157&bidPbancOrd=000",
-      "files": [
-        {
-          "name": "제안요청서(무등산 춘설차밭 특화경관 및 관광콘텐츠 구축).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01797157&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-          "rfp": true
-        },
-        {
-          "name": "과업지시서(무등산 춘설차밭 특화경관 및 관광콘텐츠 구축).hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01797157&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-          "rfp": true
-        },
-        {
-          "name": "공고문(무등산 춘설차밭 특화경관 및 관광콘텐츠 구축).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01797157&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-10-29 10:38",
-      "first_seen_ts": 1793237880
-    },
-    {
-      "id": "R26BK01791924",
-      "order": "001",
-      "title": "무등산 춘설차밭 특화경관 및 관광콘텐츠 구축 용역",
-      "agency": "전남광주통합특별시 동구",
-      "demand_agency": "전남광주통합특별시 동구",
-      "region": "전남",
-      "budget": 4000000000,
-      "notice_no": "R26BK01791924",
-      "notice_date": "2026-10-28 09:44",
-      "close_date": "2026-12-08 17:00",
-      "close_ts": 1796716800,
-      "contract_method": "일반경쟁",
-      "kind": "취소공고",
-      "renotice": false,
-      "prespec_no": "R26BD00278640",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01791924&bidPbancOrd=001",
-      "files": [],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-10-27 10:16",
-      "first_seen_ts": 1793063760
-    },
-    {
-      "id": "R26BK01785189",
-      "order": "000",
-      "title": "2027 SNS 채널 활용 국내관광 홍보 용역",
-      "agency": "한국관광공사",
-      "demand_agency": "한국관광공사",
-      "region": "전국·기타",
-      "budget": 435194000,
-      "notice_no": "R26BK01785189",
-      "notice_date": "2026-10-22 09:44",
-      "close_date": "2026-12-09 15:00",
-      "close_ts": 1796796000,
-      "contract_method": "제한경쟁",
-      "kind": "등록공고",
-      "renotice": false,
-      "prespec_no": "R26BD00284536",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01785189&bidPbancOrd=000",
-      "files": [
-        {
-          "name": "2. 제안요청서(2027 SNS 채널 활용 국내관광 홍보 용역).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01785189&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-          "rfp": true
-        },
-        {
-          "name": "1. 입찰공고문(2027 SNS 채널 활용 국내관광 홍보 용역).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01785189&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "상생결제시스템안내문.pptx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01785189&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-10-23 09:28",
-      "first_seen_ts": 1792715280
-    },
     {
       "id": "R26BK01801206",
       "order": "000",
