@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 19:11:06",
+  "updated_at": "2026-12-11 20:24:30",
   "keywords": [
     "취업",
     "관광",
@@ -14,72 +14,8 @@
     "시스템 구축"
   ],
   "total_fetched": 0,
-  "count": 7,
+  "count": 5,
   "notices": [
-    {
-      "id": "R26BK01801206",
-      "order": "000",
-      "title": "노후 IT인프라 교체 ISMP 컨설팅",
-      "agency": "한국산업은행",
-      "demand_agency": "한국산업은행",
-      "region": "전국·기타",
-      "budget": 991800000,
-      "notice_no": "R26BK01801206",
-      "notice_date": "2026-10-30 14:02",
-      "close_date": "2026-12-10 15:00",
-      "close_ts": 1796882400,
-      "contract_method": "제한경쟁",
-      "kind": "등록공고",
-      "renotice": false,
-      "prespec_no": "R26BD00283945",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01801206&bidPbancOrd=000",
-      "files": [
-        {
-          "name": "[붙임2] 제안요청서_노후 IT인프라 교체 ISMP 컨설팅.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01801206&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-          "rfp": true
-        },
-        {
-          "name": "[붙임1] 입찰공고서_노후 IT인프라 교체 ISMP 컨설팅.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01801206&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "[붙임1] 입찰공고서_노후 IT인프라 교체 ISMP 컨설팅.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01801206&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-02 10:22",
-      "first_seen_ts": 1793582520
-    },
-    {
-      "id": "R26BK01800507",
-      "order": "001",
-      "title": "노후 IT인프라 교체 ISMP 컨설팅",
-      "agency": "한국산업은행",
-      "demand_agency": "한국산업은행",
-      "region": "전국·기타",
-      "budget": 991800000,
-      "notice_no": "R26BK01800507",
-      "notice_date": "2026-10-30 14:05",
-      "close_date": "2026-12-10 15:00",
-      "close_ts": 1796882400,
-      "contract_method": "제한경쟁",
-      "kind": "취소공고",
-      "renotice": false,
-      "prespec_no": "R26BD00283945",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01800507&bidPbancOrd=001",
-      "files": [],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-10-30 10:39",
-      "first_seen_ts": 1793324340
-    },
     {
       "id": "R26BK01804229",
       "order": "000",
