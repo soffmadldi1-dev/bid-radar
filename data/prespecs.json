@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 20:44:51",
+  "updated_at": "2026-12-13 18:30:50",
   "keywords": [
     "취업",
     "관광",
@@ -9,7 +9,7 @@
     "컨설팅"
   ],
   "total_fetched": 4000,
-  "count": 127,
+  "count": 121,
   "prespecs": [
     {
       "id": "R26BD00314898",
@@ -32,6 +32,34 @@
       ],
       "first_seen": "2026-12-11 20:26",
       "first_seen_ts": 1796988360
+    },
+    {
+      "id": "R26BD00315019",
+      "title": "2027년도 화성시문화관광재단 도서관본부 청소용역 [긴급]",
+      "agency": "재단법인 화성시문화관광재단",
+      "demand_agency": "재단법인 화성시문화관광재단",
+      "region": "경기",
+      "budget": 2037755000,
+      "notice_no": "R26BD00315019",
+      "notice_date": "2026-12-11 10:25",
+      "notice_ts": 1796952358,
+      "close_date": "2026-12-14 15:00",
+      "close_ts": 1797228000,
+      "delivery_date": "2027-12-31 00:00",
+      "officer": "조유경",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315019&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-13 18:30",
+      "first_seen_ts": 1797154200
     },
     {
       "id": "R26BD00314985",
@@ -3789,227 +3817,6 @@
       ],
       "first_seen": "2026-11-17 13:21",
       "first_seen_ts": 1794889260
-    },
-    {
-      "id": "R26BD00298782",
-      "title": "[긴급]공동주택 재정비 컨설팅 용역(럭키, 토평한일아파트)",
-      "agency": "경기도 구리시",
-      "demand_agency": "경기도 구리시",
-      "region": "경기",
-      "budget": 193875000,
-      "notice_no": "R26BD00298782",
-      "notice_date": "2026-11-13 15:33",
-      "notice_ts": 1794551594,
-      "close_date": "2026-11-16 23:59",
-      "close_ts": 1794841140,
-      "delivery_date": "",
-      "officer": "황상기 031-550-2737",
-      "bid_nos": "",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00298782&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-14 10:59",
-      "first_seen_ts": 1794621540
-    },
-    {
-      "id": "R26BD00300014",
-      "title": "2027년 과기정통부 데이터 품질관리 및 이용활성화 컨설팅 사업 발주 의뢰",
-      "agency": "조달청 대전지방조달청",
-      "demand_agency": "과학기술정보통신부",
-      "region": "대전",
-      "budget": 136336000,
-      "notice_no": "R26BD00300014",
-      "notice_date": "2026-11-13 14:18",
-      "notice_ts": 1794547105,
-      "close_date": "2026-11-18 23:59",
-      "close_ts": 1795013940,
-      "delivery_date": "2027-12-31 00:00",
-      "officer": "차도빈 070-4056-8393",
-      "bid_nos": "R26BK01860814",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300014&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-14 10:59",
-      "first_seen_ts": 1794621540
-    },
-    {
-      "id": "R26BD00299970",
-      "title": "사무업무 인사 및 보수체계 통합 컨설팅 용역",
-      "agency": "코레일네트웍스주식회사",
-      "demand_agency": "코레일네트웍스주식회사",
-      "region": "전국·기타",
-      "budget": 104698620,
-      "notice_no": "R26BD00299970",
-      "notice_date": "2026-11-13 13:55",
-      "notice_ts": 1794545722,
-      "close_date": "2026-11-18 23:59",
-      "close_ts": 1795013940,
-      "delivery_date": "",
-      "officer": "박소정",
-      "bid_nos": "R26BK01842156",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00299970&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00299970&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 3",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00299970&fileType=BFDTL&fileSeq=3",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-14 10:59",
-      "first_seen_ts": 1794621540
-    },
-    {
-      "id": "R26BD00299878",
-      "title": "KLID 개인정보 보호 관리체계 구축 컨설팅 용역",
-      "agency": "조달청 서울지방조달청",
-      "demand_agency": "한국지역정보개발원",
-      "region": "서울",
-      "budget": 164292260,
-      "notice_no": "R26BD00299878",
-      "notice_date": "2026-11-13 13:01",
-      "notice_ts": 1794542505,
-      "close_date": "2026-11-18 23:59",
-      "close_ts": 1795013940,
-      "delivery_date": "",
-      "officer": "정채윤 070-4056-8690",
-      "bid_nos": "R26BK01842378",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00299878&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-14 10:59",
-      "first_seen_ts": 1794621540
-    },
-    {
-      "id": "R26BD00299694",
-      "title": "2027 외래관광객조사 현장조사 용역",
-      "agency": "한국문화관광연구원",
-      "demand_agency": "한국문화관광연구원",
-      "region": "전국·기타",
-      "budget": 522000000,
-      "notice_no": "R26BD00299694",
-      "notice_date": "2026-11-13 09:27",
-      "notice_ts": 1794529667,
-      "close_date": "2026-11-18 23:59",
-      "close_ts": 1795013940,
-      "delivery_date": "2028-04-30 00:00",
-      "officer": "박상준 02-2669-6972",
-      "bid_nos": "R26BK01828424",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00299694&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00299694&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 3",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00299694&fileType=BFDTL&fileSeq=3",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-11-13 11:28",
-      "first_seen_ts": 1794536880
-    },
-    {
-      "id": "R26BD00299677",
-      "title": "(국고-ANCHOR사업) 2026학년도 앵커사업 취업실전 코칭캠프 프로그램 운영",
-      "agency": "대전과학기술대학교 산학협력단",
-      "demand_agency": "대전과학기술대학교 산학협력단",
-      "region": "대전",
-      "budget": 25000000,
-      "notice_no": "R26BD00299677",
-      "notice_date": "2026-11-13 09:08",
-      "notice_ts": 1794528538,
-      "close_date": "2026-11-18 23:59",
-      "close_ts": 1795013940,
-      "delivery_date": "2026-12-22 00:00",
-      "officer": "최상영 042-580-6152",
-      "bid_nos": "R26BK01828357",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00299677&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00299677&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "취업"
-      ],
-      "first_seen": "2026-11-13 11:28",
-      "first_seen_ts": 1794536880
-    },
-    {
-      "id": "R26BD00299675",
-      "title": "한양대학교ERICA 창업기업 TRL 진단 및 사업화 스케일업 컨설팅",
-      "agency": "한양대학교 에리카산학협력단",
-      "demand_agency": "한양대학교 에리카산학협력단",
-      "region": "전국·기타",
-      "budget": 23000000,
-      "notice_no": "R26BD00299675",
-      "notice_date": "2026-11-13 09:05",
-      "notice_ts": 1794528320,
-      "close_date": "2026-11-18 23:59",
-      "close_ts": 1795013940,
-      "delivery_date": "2027-01-31 00:00",
-      "officer": "서상진",
-      "bid_nos": "R26BK01841240",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00299675&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-13 11:28",
-      "first_seen_ts": 1794536880
     }
   ]
 }
