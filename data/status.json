@@ -6,8 +6,8 @@
   "prespec": {
     "ok": true,
     "message": "정상 수집",
-    "count": 121,
+    "count": 125,
     "endpoint": "ao/HrcspSsstndrdInfoService/getPublicPrcureThngInfoServc"
   },
-  "checked_at": "2026-12-13 18:30:50"
+  "checked_at": "2026-12-14 18:54:26"
 }
