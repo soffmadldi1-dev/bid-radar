@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 00:59:37",
+  "updated_at": "2026-12-16 18:48:19",
   "keywords": [
     "취업",
     "관광",
@@ -8,9 +8,235 @@
     "교육훈련",
     "컨설팅"
   ],
-  "total_fetched": 4000,
-  "count": 133,
+  "total_fetched": 3887,
+  "count": 138,
   "prespecs": [
+    {
+      "id": "R26BD00316877",
+      "title": "[입찰대행]공주 한옥마을,공주 충청감영 생생마을 복합관광서비스 운영관리(협상)",
+      "agency": "충청남도 공주시",
+      "demand_agency": "충청남도 공주시",
+      "region": "충남",
+      "budget": 10967277000,
+      "notice_no": "R26BD00316877",
+      "notice_date": "2026-12-16 16:59",
+      "notice_ts": 1797407942,
+      "close_date": "2026-12-21 23:59",
+      "close_ts": 1797865140,
+      "delivery_date": "2031-12-31 00:00",
+      "officer": "윤혜진",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316877&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316877&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-16 18:48",
+      "first_seen_ts": 1797414480
+    },
+    {
+      "id": "R26BD00316854",
+      "title": "2027년 해양경찰 퇴직지원 컨설팅 사업 용역계약",
+      "agency": "조달청 인천지방조달청",
+      "demand_agency": "해양경찰청",
+      "region": "인천",
+      "budget": 191929400,
+      "notice_no": "R26BD00316854",
+      "notice_date": "2026-12-16 16:32",
+      "notice_ts": 1797406337,
+      "close_date": "2026-12-21 23:59",
+      "close_ts": 1797865140,
+      "delivery_date": "2027-12-31 00:00",
+      "officer": "한범수 070-4056-7783",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316854&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "컨설팅"
+      ],
+      "first_seen": "2026-12-16 18:48",
+      "first_seen_ts": 1797414480
+    },
+    {
+      "id": "R26BD00316754",
+      "title": "2027 관광기업 미국 오픈 이노베이션 용역",
+      "agency": "한국관광공사",
+      "demand_agency": "한국관광공사",
+      "region": "전국·기타",
+      "budget": 128050000,
+      "notice_no": "R26BD00316754",
+      "notice_date": "2026-12-16 14:29",
+      "notice_ts": 1797398956,
+      "close_date": "2026-12-19 23:59",
+      "close_ts": 1797692340,
+      "delivery_date": "2027-12-10 00:00",
+      "officer": "김채은",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316754&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316754&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 3",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316754&fileType=BFDTL&fileSeq=3",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-16 18:48",
+      "first_seen_ts": 1797414480
+    },
+    {
+      "id": "R26BD00316751",
+      "title": "2027 관광기업 아시아 오픈 이노베이션 용역",
+      "agency": "한국관광공사",
+      "demand_agency": "한국관광공사",
+      "region": "전국·기타",
+      "budget": 189970000,
+      "notice_no": "R26BD00316751",
+      "notice_date": "2026-12-16 14:24",
+      "notice_ts": 1797398680,
+      "close_date": "2026-12-19 23:59",
+      "close_ts": 1797692340,
+      "delivery_date": "2027-12-10 00:00",
+      "officer": "김채은",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316751&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316751&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 3",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316751&fileType=BFDTL&fileSeq=3",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-16 18:48",
+      "first_seen_ts": 1797414480
+    },
+    {
+      "id": "R26BD00316737",
+      "title": "[앵커사업] 2026 CDS 빅데이터 분석 전문가 인재양성 교육 및 경진대회 운영 용역",
+      "agency": "연세대학교 미래캠퍼스",
+      "demand_agency": "연세대학교 미래캠퍼스",
+      "region": "전국·기타",
+      "budget": 49988000,
+      "notice_no": "R26BD00316737",
+      "notice_date": "2026-12-16 14:10",
+      "notice_ts": 1797397844,
+      "close_date": "2026-12-21 23:59",
+      "close_ts": 1797865140,
+      "delivery_date": "2027-01-22 00:00",
+      "officer": "봉하범 033-760-2136",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316737&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "인재양성"
+      ],
+      "first_seen": "2026-12-16 18:48",
+      "first_seen_ts": 1797414480
+    },
+    {
+      "id": "R26BD00316566",
+      "title": "2026년 대전 지역성장 인재양성체계(앵커)사업「DST+K-Shift 온·오프라인 교육 플랫폼 구축」사업 위탁업체 선정",
+      "agency": "대전과학기술대학교 산학협력단",
+      "demand_agency": "대전과학기술대학교 산학협력단",
+      "region": "대전",
+      "budget": 45000000,
+      "notice_no": "R26BD00316566",
+      "notice_date": "2026-12-16 09:38",
+      "notice_ts": 1797381535,
+      "close_date": "2026-12-21 23:59",
+      "close_ts": 1797865140,
+      "delivery_date": "2027-02-28 00:00",
+      "officer": "최상영 042-580-6152",
+      "bid_nos": "R26BK01907690",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316566&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316566&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "인재양성"
+      ],
+      "first_seen": "2026-12-16 18:48",
+      "first_seen_ts": 1797414480
+    },
+    {
+      "id": "R26BD00316542",
+      "title": "2026년 K-BIC 지역정주형 글로벌 인재양성 프로그램 운영 용역",
+      "agency": "대구대학교 산학협력단",
+      "demand_agency": "대구대학교 산학협력단",
+      "region": "대구",
+      "budget": 60000000,
+      "notice_no": "R26BD00316542",
+      "notice_date": "2026-12-16 08:35",
+      "notice_ts": 1797377741,
+      "close_date": "2026-12-21 23:59",
+      "close_ts": 1797865140,
+      "delivery_date": "2027-02-12 00:00",
+      "officer": "현영혜",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316542&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "인재양성"
+      ],
+      "first_seen": "2026-12-16 18:48",
+      "first_seen_ts": 1797414480
+    },
     {
       "id": "R26BD00316479",
       "title": "청도관광네트워크도로개설사업폐기물처리용역",
@@ -615,7 +841,7 @@
       "close_ts": 1797346740,
       "delivery_date": "2028-12-31 00:00",
       "officer": "한민기 051-780-2161",
-      "bid_nos": "",
+      "bid_nos": "R26BK01909537",
       "files": [
         {
           "name": "첨부파일 1",
@@ -719,7 +945,7 @@
       "close_ts": 1797346740,
       "delivery_date": "2027-02-12 00:00",
       "officer": "여민정 053-810-1286",
-      "bid_nos": "",
+      "bid_nos": "R26BK01895954",
       "files": [
         {
           "name": "첨부파일 1",
@@ -747,7 +973,7 @@
       "close_ts": 1797346740,
       "delivery_date": "",
       "officer": "서정훈 044-330-2235",
-      "bid_nos": "",
+      "bid_nos": "R26BK01909315",
       "files": [
         {
           "name": "첨부파일 1",
@@ -1201,7 +1427,7 @@
       "close_ts": 1797346740,
       "delivery_date": "",
       "officer": "임성민",
-      "bid_nos": "",
+      "bid_nos": "R26BK01906184",
       "files": [
         {
           "name": "첨부파일 1",
@@ -1366,7 +1592,7 @@
       "close_ts": 1796947140,
       "delivery_date": "2027-06-30 00:00",
       "officer": "김동수 055-790-9237",
-      "bid_nos": "",
+      "bid_nos": "R26BK01909065",
       "files": [
         {
           "name": "첨부파일 1",
@@ -1442,7 +1668,7 @@
       "close_ts": 1797087540,
       "delivery_date": "",
       "officer": "김지현 ***********",
-      "bid_nos": "R26BK01884887,R26BK01884458",
+      "bid_nos": "R26BK01884458,R26BK01884887",
       "files": [],
       "matched": [
         "취업"
@@ -4145,50 +4371,6 @@
       ],
       "matched": [
         "관광"
-      ],
-      "first_seen": "2026-11-18 12:21",
-      "first_seen_ts": 1794972060
-    },
-    {
-      "id": "R26BD00301121",
-      "title": "한림대학교 글로컬대학 메가프로젝트 AIDC 특화인재 양성 해외현장학습 운영 업체 선정",
-      "agency": "한림대학교 산학협력단",
-      "demand_agency": "한림대학교 산학협력단",
-      "region": "전국·기타",
-      "budget": 154000000,
-      "notice_no": "R26BD00301121",
-      "notice_date": "2026-11-16 17:18",
-      "notice_ts": 1794817096,
-      "close_date": "2026-11-21 23:59",
-      "close_ts": 1795273140,
-      "delivery_date": "2027-02-28 00:00",
-      "officer": "문희성 033-248-1171",
-      "bid_nos": "R26BK01833856",
-      "files": [],
-      "matched": [
-        "인재양성"
-      ],
-      "first_seen": "2026-11-18 12:21",
-      "first_seen_ts": 1794972060
-    },
-    {
-      "id": "R26BD00301076",
-      "title": "한림대학교 지역성장 인재양성체계(앵커) GB튜터 교육과정 해외 연수 운영 업체 선정",
-      "agency": "한림대학교 산학협력단",
-      "demand_agency": "한림대학교 산학협력단",
-      "region": "전국·기타",
-      "budget": 42000000,
-      "notice_no": "R26BD00301076",
-      "notice_date": "2026-11-16 16:52",
-      "notice_ts": 1794815526,
-      "close_date": "2026-11-21 23:59",
-      "close_ts": 1795273140,
-      "delivery_date": "2027-01-29 00:00",
-      "officer": "문희성 033-248-1171",
-      "bid_nos": "R26BK01833674",
-      "files": [],
-      "matched": [
-        "인재양성"
       ],
       "first_seen": "2026-11-18 12:21",
       "first_seen_ts": 1794972060
