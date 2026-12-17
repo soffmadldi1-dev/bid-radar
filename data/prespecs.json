@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 18:48:19",
+  "updated_at": "2026-12-17 11:06:11",
   "keywords": [
     "취업",
     "관광",
@@ -8,9 +8,53 @@
     "교육훈련",
     "컨설팅"
   ],
-  "total_fetched": 3887,
-  "count": 138,
+  "total_fetched": 3855,
+  "count": 137,
   "prespecs": [
+    {
+      "id": "R26BD00317039",
+      "title": "[재공고]2026 MJU 글로벌 창업 인재 양성 프로그램 운영 용역",
+      "agency": "명지대학교",
+      "demand_agency": "명지대학교",
+      "region": "전국·기타",
+      "budget": 30000000,
+      "notice_no": "R26BD00317039",
+      "notice_date": "2026-12-17 09:02",
+      "notice_ts": 1797465779,
+      "close_date": "2026-12-22 23:59",
+      "close_ts": 1797951540,
+      "delivery_date": "2027-01-15 00:00",
+      "officer": "한윤정 031-330-6716",
+      "bid_nos": "R26BK01910559",
+      "files": [],
+      "matched": [
+        "인재양성"
+      ],
+      "first_seen": "2026-12-17 11:06",
+      "first_seen_ts": 1797473160
+    },
+    {
+      "id": "R26BD00317031",
+      "title": "[재공고] 강릉영동대학교 AI+휴먼케어 융합혁신인재 양성을 위한 2027학년도 교육과정 고도화 개발(개편) 용역",
+      "agency": "강릉영동대학 산학협력단",
+      "demand_agency": "강릉영동대학 산학협력단",
+      "region": "강원",
+      "budget": 220000000,
+      "notice_no": "R26BD00317031",
+      "notice_date": "2026-12-17 08:47",
+      "notice_ts": 1797464852,
+      "close_date": "2026-12-22 23:59",
+      "close_ts": 1797951540,
+      "delivery_date": "",
+      "officer": "윤재철",
+      "bid_nos": "R26BK01910520",
+      "files": [],
+      "matched": [
+        "인재양성"
+      ],
+      "first_seen": "2026-12-17 11:06",
+      "first_seen_ts": 1797473160
+    },
     {
       "id": "R26BD00316877",
       "title": "[입찰대행]공주 한옥마을,공주 충청감영 생생마을 복합관광서비스 운영관리(협상)",
@@ -223,7 +267,7 @@
       "close_ts": 1797865140,
       "delivery_date": "2027-02-12 00:00",
       "officer": "현영혜",
-      "bid_nos": "",
+      "bid_nos": "R26BK01910943,R26BK01910635",
       "files": [
         {
           "name": "첨부파일 1",
@@ -671,7 +715,7 @@
       "close_ts": 1797433140,
       "delivery_date": "2027-12-31 00:00",
       "officer": "박의연 02-2001-7723",
-      "bid_nos": "",
+      "bid_nos": "R26BK01898336",
       "files": [
         {
           "name": "첨부파일 1",
@@ -907,7 +951,7 @@
       "close_ts": 1797346740,
       "delivery_date": "2027-11-30 00:00",
       "officer": "이은영 02-3460-7122",
-      "bid_nos": "",
+      "bid_nos": "R26BK01908963",
       "files": [
         {
           "name": "첨부파일 1",
@@ -1100,7 +1144,7 @@
       "close_ts": 1797260340,
       "delivery_date": "",
       "officer": "김길구 02-2164-4771",
-      "bid_nos": "",
+      "bid_nos": "R26BK01910577",
       "files": [
         {
           "name": "첨부파일 1",
@@ -4288,89 +4332,6 @@
       ],
       "matched": [
         "직무역량"
-      ],
-      "first_seen": "2026-11-18 12:21",
-      "first_seen_ts": 1794972060
-    },
-    {
-      "id": "R26BD00301380",
-      "title": "한림대학교 글로컬대학 메가프로젝트 AIDC 특화인재 양성 해외현장학습 운영 업체 선정",
-      "agency": "한림대학교",
-      "demand_agency": "한림대학교",
-      "region": "전국·기타",
-      "budget": 154000000,
-      "notice_no": "R26BD00301380",
-      "notice_date": "2026-11-17 10:15",
-      "notice_ts": 1794878147,
-      "close_date": "2026-11-22 23:59",
-      "close_ts": 1795359540,
-      "delivery_date": "2027-02-28 00:00",
-      "officer": "문희성 033-248-1171",
-      "bid_nos": "R26BK01835011",
-      "files": [],
-      "matched": [
-        "인재양성"
-      ],
-      "first_seen": "2026-11-18 12:21",
-      "first_seen_ts": 1794972060
-    },
-    {
-      "id": "R26BD00301360",
-      "title": "백두대간 관광권역 관광개발 기본구상 및 타당성조사 용역",
-      "agency": "경상북도문화관광공사",
-      "demand_agency": "경상북도문화관광공사",
-      "region": "경북",
-      "budget": 140000000,
-      "notice_no": "R26BD00301360",
-      "notice_date": "2026-11-17 09:54",
-      "notice_ts": 1794876853,
-      "close_date": "2026-11-22 23:59",
-      "close_ts": 1795359540,
-      "delivery_date": "",
-      "officer": "최준한 054-740-7318",
-      "bid_nos": "R26BK01849640",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301360&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301360&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-11-18 12:21",
-      "first_seen_ts": 1794972060
-    },
-    {
-      "id": "R26BD00301322",
-      "title": "지역관광 안테나숍 미화 및 시설관리 용역",
-      "agency": "서울특별시",
-      "demand_agency": "서울특별시",
-      "region": "서울",
-      "budget": 737103000,
-      "notice_no": "R26BD00301322",
-      "notice_date": "2026-11-17 09:29",
-      "notice_ts": 1794875352,
-      "close_date": "2026-11-22 23:59",
-      "close_ts": 1795359540,
-      "delivery_date": "2028-12-31 00:00",
-      "officer": "하민주",
-      "bid_nos": "R26BK01859427,R26BK01864808",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00301322&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
       ],
       "first_seen": "2026-11-18 12:21",
       "first_seen_ts": 1794972060
