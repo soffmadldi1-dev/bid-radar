@@ -1,13 +1,13 @@
 {
-  "ok": true,
-  "message": "정상 수집",
-  "count": 3,
-  "endpoint": "ad/BidPublicInfoService/getBidPblancListInfoServc",
+  "ok": false,
+  "message": "API 서버 접속 실패(4회 시도): <urlopen error timed out>",
+  "count": null,
+  "endpoint": "",
   "prespec": {
-    "ok": true,
-    "message": "정상 수집",
-    "count": 137,
-    "endpoint": "ao/HrcspSsstndrdInfoService/getPublicPrcureThngInfoServc"
+    "ok": false,
+    "message": "API 서버 접속 실패(4회 시도): <urlopen error timed out>",
+    "count": null,
+    "endpoint": ""
   },
-  "checked_at": "2026-12-17 11:06:11"
+  "checked_at": "2026-12-18 10:31:14"
 }
