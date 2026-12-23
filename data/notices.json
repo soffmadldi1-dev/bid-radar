@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 12:02:45",
+  "updated_at": "2026-12-23 10:57:59",
   "keywords": [
     "취업",
     "관광",
@@ -14,92 +14,6 @@
     "시스템 구축"
   ],
   "total_fetched": 0,
-  "count": 2,
-  "notices": [
-    {
-      "id": "R26BK01817986",
-      "order": "000",
-      "title": "2027 VISITKOREA SNS 채널 활용 한국관광 홍보 마케팅",
-      "agency": "한국관광공사",
-      "demand_agency": "한국관광공사",
-      "region": "전국·기타",
-      "budget": 337946000,
-      "notice_no": "R26BK01817986",
-      "notice_date": "2026-11-09 14:37",
-      "close_date": "2026-12-21 14:00",
-      "close_ts": 1797829200,
-      "contract_method": "제한경쟁",
-      "kind": "등록공고",
-      "renotice": false,
-      "prespec_no": "R26BD00293525",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01817986&bidPbancOrd=000",
-      "files": [
-        {
-          "name": "2. 제안요청서(2027 VISITKOREA SNS 채널 활용 한국관광 홍보 마케팅).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817986&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-          "rfp": true
-        },
-        {
-          "name": "1. 입찰공고문(2027 VISITKOREA SNS 채널 활용 한국관광 홍보 마케팅).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817986&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "상생결제시스템안내문.pptx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817986&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-11-10 13:03",
-      "first_seen_ts": 1794283380
-    },
-    {
-      "id": "R26BK01817902",
-      "order": "000",
-      "title": "2027 관광홍보관 하이커 운영 대행",
-      "agency": "한국관광공사",
-      "demand_agency": "한국관광공사",
-      "region": "전국·기타",
-      "budget": 2897562000,
-      "notice_no": "R26BK01817902",
-      "notice_date": "2026-11-09 14:30",
-      "close_date": "2026-12-21 15:00",
-      "close_ts": 1797832800,
-      "contract_method": "제한경쟁",
-      "kind": "등록공고",
-      "renotice": false,
-      "prespec_no": "R26BD00294336",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01817902&bidPbancOrd=000",
-      "files": [
-        {
-          "name": "2. 제안요청서(2027 관광홍보관 하이커 운영 대행).hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817902&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-          "rfp": true
-        },
-        {
-          "name": "1. 입찰공고문(2027 관광홍보관 하이커 운영 대행).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817902&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "3. (붙임) 사업설명회 개최 및 참가신청서 양식.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817902&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-          "rfp": false
-        },
-        {
-          "name": "상생결제시스템안내문.pptx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817902&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-11-10 13:03",
-      "first_seen_ts": 1794283380
-    }
-  ]
+  "count": 0,
+  "notices": []
 }

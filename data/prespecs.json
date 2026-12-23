@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 12:06:51",
+  "updated_at": "2026-12-23 11:01:02",
   "keywords": [
     "취업",
     "관광",
@@ -8,9 +8,98 @@
     "교육훈련",
     "컨설팅"
   ],
-  "total_fetched": 3329,
-  "count": 139,
+  "total_fetched": 3206,
+  "count": 140,
   "prespecs": [
+    {
+      "id": "R26BD00318895",
+      "title": "부석사 관광지구(주차장 및 부대시설) 청소 용역",
+      "agency": "경상북도 영주시",
+      "demand_agency": "경상북도 영주시",
+      "region": "경북",
+      "budget": 226762000,
+      "notice_no": "R26BD00318895",
+      "notice_date": "2026-12-22 20:29",
+      "notice_ts": 1797938968,
+      "close_date": "2026-12-25 23:59",
+      "close_ts": 1798210740,
+      "delivery_date": "2028-12-31 00:00",
+      "officer": "박민경 054-639-6505",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318895&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318895&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-23 11:01",
+      "first_seen_ts": 1797991260
+    },
+    {
+      "id": "R26BD00318838",
+      "title": "[앵커] 광주관광기업 점프업 (CT인큐베이팅)프로그램 운영 용역",
+      "agency": "조선이공대학교 산학협력단",
+      "demand_agency": "조선이공대학교 산학협력단",
+      "region": "전국·기타",
+      "budget": 89000000,
+      "notice_no": "R26BD00318838",
+      "notice_date": "2026-12-22 17:10",
+      "notice_ts": 1797927044,
+      "close_date": "2026-12-25 23:59",
+      "close_ts": 1798210740,
+      "delivery_date": "2027-02-19 00:00",
+      "officer": "최상진 062-230-8083",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318838&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-23 11:01",
+      "first_seen_ts": 1797991260
+    },
+    {
+      "id": "R26BD00318714",
+      "title": "2027년 대구관광 국내외 SNS채널 운영 용역",
+      "agency": "재단법인대구문화예술진흥원",
+      "demand_agency": "재단법인대구문화예술진흥원",
+      "region": "대구",
+      "budget": 300000000,
+      "notice_no": "R26BD00318714",
+      "notice_date": "2026-12-22 15:37",
+      "notice_ts": 1797921477,
+      "close_date": "2026-12-27 23:59",
+      "close_ts": 1798383540,
+      "delivery_date": "2027-12-31 00:00",
+      "officer": "여나경 053-430-1263",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318714&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-23 11:01",
+      "first_seen_ts": 1797991260
+    },
     {
       "id": "R26BD00318556",
       "title": "(긴급)2026 지역상권 육성사업 로컬테마상권(구룡포) 체류형 로컬관광 콘텐츠 개발 및 운영 용역",
@@ -101,7 +190,7 @@
       "close_ts": 1798383540,
       "delivery_date": "2027-02-26 00:00",
       "officer": "김진영 041-580-1117",
-      "bid_nos": "",
+      "bid_nos": "R26BK01918838",
       "files": [
         {
           "name": "첨부파일 1",
@@ -855,7 +944,7 @@
       "close_ts": 1797692340,
       "delivery_date": "2027-12-10 00:00",
       "officer": "김채은",
-      "bid_nos": "",
+      "bid_nos": "R26BK01921200",
       "files": [
         {
           "name": "첨부파일 1",
@@ -893,7 +982,7 @@
       "close_ts": 1797692340,
       "delivery_date": "2027-12-10 00:00",
       "officer": "김채은",
-      "bid_nos": "",
+      "bid_nos": "R26BK01921296",
       "files": [
         {
           "name": "첨부파일 1",
@@ -1136,7 +1225,7 @@
       "close_ts": 1797778740,
       "delivery_date": "",
       "officer": "고주환 02-6360-6112",
-      "bid_nos": "",
+      "bid_nos": "R26BK01920152",
       "files": [
         {
           "name": "첨부파일 1",
@@ -1192,7 +1281,7 @@
       "close_ts": 1797692340,
       "delivery_date": "2027-02-14 00:00",
       "officer": "임영은",
-      "bid_nos": "",
+      "bid_nos": "R26BK01919644",
       "files": [
         {
           "name": "첨부파일 1",
@@ -1953,7 +2042,7 @@
       "close_ts": 1797260340,
       "delivery_date": "2027-02-19 00:00",
       "officer": "정대인 070-4056-6546",
-      "bid_nos": "",
+      "bid_nos": "R26BK01917772",
       "files": [
         {
           "name": "첨부파일 1",
@@ -4327,82 +4416,6 @@
         {
           "name": "첨부파일 3",
           "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00304473&fileType=BFDTL&fileSeq=3",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-25 13:49",
-      "first_seen_ts": 1795582140
-    },
-    {
-      "id": "R26BD00304491",
-      "title": "(2026/27 KSP-AfDB 공동컨설팅) 탄자니아 깨끗한 잔지바르를 위한 폐기물 분리 체계 강화",
-      "agency": "한국수출입은행",
-      "demand_agency": "한국수출입은행",
-      "region": "전국·기타",
-      "budget": 387476606,
-      "notice_no": "R26BD00304491",
-      "notice_date": "2026-11-23 10:44",
-      "notice_ts": 1795398293,
-      "close_date": "2026-11-26 23:59",
-      "close_ts": 1795705140,
-      "delivery_date": "2027-08-31 00:00",
-      "officer": "장예린",
-      "bid_nos": "R26BK01854147",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00304491&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00304491&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 3",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00304491&fileType=BFDTL&fileSeq=3",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "컨설팅"
-      ],
-      "first_seen": "2026-11-25 13:49",
-      "first_seen_ts": 1795582140
-    },
-    {
-      "id": "R26BD00304568",
-      "title": "(2026/27 KSP-CAF 공동컨설팅) 아르헨티나 네우켄 지역의 지속 가능한 스마트 위생관리 모델 구축: 폐기물 제로 슬러지 전환",
-      "agency": "한국수출입은행",
-      "demand_agency": "한국수출입은행",
-      "region": "전국·기타",
-      "budget": 422022134,
-      "notice_no": "R26BD00304568",
-      "notice_date": "2026-11-23 10:29",
-      "notice_ts": 1795397381,
-      "close_date": "2026-11-26 23:59",
-      "close_ts": 1795705140,
-      "delivery_date": "2027-08-31 00:00",
-      "officer": "조재동 ***********",
-      "bid_nos": "R26BK01855929",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00304568&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00304568&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 3",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00304568&fileType=BFDTL&fileSeq=3",
           "rfp": false
         }
       ],
