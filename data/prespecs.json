@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:00:00",
+  "updated_at": "2026-12-29 13:10:01",
   "keywords": [
     "취업",
     "관광",
@@ -8,9 +8,123 @@
     "교육훈련",
     "컨설팅"
   ],
-  "total_fetched": 2883,
-  "count": 121,
+  "total_fetched": 2824,
+  "count": 123,
   "prespecs": [
+    {
+      "id": "R26BD00320381",
+      "title": "2027 서울관광 대표 다국어 홍보물 디자인 제작 용역",
+      "agency": "재단법인 서울관광재단",
+      "demand_agency": "재단법인 서울관광재단",
+      "region": "서울",
+      "budget": 131330000,
+      "notice_no": "R26BD00320381",
+      "notice_date": "2026-12-28 16:27",
+      "notice_ts": 1798442864,
+      "close_date": "2027-01-03 23:59",
+      "close_ts": 1798988340,
+      "delivery_date": "2027-12-31 00:00",
+      "officer": "남리화 02-3788-8142",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320381&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320381&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 3",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320381&fileType=BFDTL&fileSeq=3",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 4",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320381&fileType=BFDTL&fileSeq=4",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-29 13:10",
+      "first_seen_ts": 1798517400
+    },
+    {
+      "id": "R26BD00320296",
+      "title": "2027년 해외기관 지재권 컨설팅 사업",
+      "agency": "지식재산처",
+      "demand_agency": "지식재산처",
+      "region": "전국·기타",
+      "budget": 200000000,
+      "notice_no": "R26BD00320296",
+      "notice_date": "2026-12-28 14:23",
+      "notice_ts": 1798435421,
+      "close_date": "2026-12-31 23:59",
+      "close_ts": 1798729140,
+      "delivery_date": "2027-12-10 00:00",
+      "officer": "유광해 042-481-5016",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320296&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320296&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "컨설팅"
+      ],
+      "first_seen": "2026-12-29 13:10",
+      "first_seen_ts": 1798517400
+    },
+    {
+      "id": "R26BD00320252",
+      "title": "2027 관광기업지원센터 운영 및 관리",
+      "agency": "한국관광공사",
+      "demand_agency": "한국관광공사",
+      "region": "전국·기타",
+      "budget": 200000000,
+      "notice_no": "R26BD00320252",
+      "notice_date": "2026-12-28 13:38",
+      "notice_ts": 1798432707,
+      "close_date": "2026-12-31 23:59",
+      "close_ts": 1798729140,
+      "delivery_date": "2027-12-31 00:00",
+      "officer": "김채은",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320252&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320252&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 3",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320252&fileType=BFDTL&fileSeq=3",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "관광"
+      ],
+      "first_seen": "2026-12-29 13:10",
+      "first_seen_ts": 1798517400
+    },
     {
       "id": "R26BD00320121",
       "title": "2027년 경남관광 홍보 SNS 운영",
@@ -302,7 +416,7 @@
       "close_ts": 1798210740,
       "delivery_date": "2028-12-31 00:00",
       "officer": "박민경 054-639-6505",
-      "bid_nos": "",
+      "bid_nos": "R26BK01927117",
       "files": [
         {
           "name": "첨부파일 1",
@@ -363,7 +477,7 @@
       "close_ts": 1798383540,
       "delivery_date": "2027-12-31 00:00",
       "officer": "여나경 053-430-1263",
-      "bid_nos": "",
+      "bid_nos": "R26BK01926613",
       "files": [
         {
           "name": "첨부파일 1",
@@ -538,7 +652,7 @@
       "close_ts": 1798297140,
       "delivery_date": "2027-02-15 00:00",
       "officer": "이한빈",
-      "bid_nos": "",
+      "bid_nos": "R26BK01926374",
       "files": [
         {
           "name": "첨부파일 1",
@@ -3765,39 +3879,6 @@
       ],
       "first_seen": "2026-12-03 02:17",
       "first_seen_ts": 1796231820
-    },
-    {
-      "id": "R26BD00308435",
-      "title": "2027~2028년도 의정부문화관광재단 청소·경비 용역 계약",
-      "agency": "재단법인 의정부문화관광재단",
-      "demand_agency": "재단법인 의정부문화관광재단",
-      "region": "경기",
-      "budget": 1262114000,
-      "notice_no": "R26BD00308435",
-      "notice_date": "2026-11-28 18:28",
-      "notice_ts": 1795858081,
-      "close_date": "2026-12-03 23:59",
-      "close_ts": 1796309940,
-      "delivery_date": "2028-12-31 00:00",
-      "officer": "김승은 031-828-5807",
-      "bid_nos": "R26BK01882144",
-      "files": [
-        {
-          "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00308435&fileType=BFDTL&fileSeq=1",
-          "rfp": false
-        },
-        {
-          "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00308435&fileType=BFDTL&fileSeq=2",
-          "rfp": false
-        }
-      ],
-      "matched": [
-        "관광"
-      ],
-      "first_seen": "2026-12-01 19:26",
-      "first_seen_ts": 1796120760
     }
   ]
 }
