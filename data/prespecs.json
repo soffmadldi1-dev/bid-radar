@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 13:10:01",
+  "updated_at": "2026-12-30 11:30:36",
   "keywords": [
     "취업",
     "관광",
@@ -8,9 +8,104 @@
     "교육훈련",
     "컨설팅"
   ],
-  "total_fetched": 2824,
-  "count": 123,
+  "total_fetched": 2827,
+  "count": 126,
   "prespecs": [
+    {
+      "id": "R26BD00321071",
+      "title": "[청년] 청년도약 인재양성 부트캠프 반도체AI 초급과정 교육운영 및 중급과정 홍보지원·과정개발 용역",
+      "agency": "조선이공대학교 산학협력단",
+      "demand_agency": "조선이공대학교 산학협력단",
+      "region": "전국·기타",
+      "budget": 77000000,
+      "notice_no": "R26BD00321071",
+      "notice_date": "2026-12-30 11:27",
+      "notice_ts": 1798597643,
+      "close_date": "2027-01-03 23:59",
+      "close_ts": 1798988340,
+      "delivery_date": "2027-01-28 00:00",
+      "officer": "최상진 062-230-8083",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321071&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "인재양성"
+      ],
+      "first_seen": "2026-12-30 11:30",
+      "first_seen_ts": 1798597800
+    },
+    {
+      "id": "R26BD00320687",
+      "title": "2027 관광일자리센터 및 신중년 취업지원서비스 운영",
+      "agency": "한국관광공사",
+      "demand_agency": "한국관광공사",
+      "region": "전국·기타",
+      "budget": 676894000,
+      "notice_no": "R26BD00320687",
+      "notice_date": "2026-12-29 13:48",
+      "notice_ts": 1798519723,
+      "close_date": "2027-01-01 23:59",
+      "close_ts": 1798815540,
+      "delivery_date": "2027-12-31 00:00",
+      "officer": "김채은",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320687&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320687&fileType=BFDTL&fileSeq=2",
+          "rfp": false
+        },
+        {
+          "name": "첨부파일 3",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320687&fileType=BFDTL&fileSeq=3",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "취업",
+        "관광"
+      ],
+      "first_seen": "2026-12-30 11:30",
+      "first_seen_ts": 1798597800
+    },
+    {
+      "id": "R26BD00320668",
+      "title": "2026 한국환경산업기술원 지속가능경영보고서 발간 및 컨설팅",
+      "agency": "한국환경산업기술원",
+      "demand_agency": "한국환경산업기술원",
+      "region": "경북",
+      "budget": 66000000,
+      "notice_no": "R26BD00320668",
+      "notice_date": "2026-12-29 13:23",
+      "notice_ts": 1798518233,
+      "close_date": "2027-01-03 23:59",
+      "close_ts": 1798988340,
+      "delivery_date": "",
+      "officer": "김용주 02-2284-1143",
+      "bid_nos": "",
+      "files": [
+        {
+          "name": "첨부파일 1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320668&fileType=BFDTL&fileSeq=1",
+          "rfp": false
+        }
+      ],
+      "matched": [
+        "컨설팅"
+      ],
+      "first_seen": "2026-12-30 11:30",
+      "first_seen_ts": 1798597800
+    },
     {
       "id": "R26BD00320381",
       "title": "2027 서울관광 대표 다국어 홍보물 디자인 제작 용역",
@@ -64,20 +159,20 @@
       "notice_no": "R26BD00320296",
       "notice_date": "2026-12-28 14:23",
       "notice_ts": 1798435421,
-      "close_date": "2026-12-31 23:59",
-      "close_ts": 1798729140,
+      "close_date": "2027-01-02 23:59",
+      "close_ts": 1798901940,
       "delivery_date": "2027-12-10 00:00",
       "officer": "유광해 042-481-5016",
       "bid_nos": "",
       "files": [
         {
           "name": "첨부파일 1",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320296&fileType=BFDTL&fileSeq=1",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320296&fileType=BFDTL&fileSeq=2",
           "rfp": false
         },
         {
           "name": "첨부파일 2",
-          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320296&fileType=BFDTL&fileSeq=2",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320296&fileType=BFDTL&fileSeq=3",
           "rfp": false
         }
       ],
@@ -505,7 +600,7 @@
       "close_ts": 1798383540,
       "delivery_date": "2027-02-28 00:00",
       "officer": "이규택",
-      "bid_nos": "",
+      "bid_nos": "R26BK01928898",
       "files": [
         {
           "name": "첨부파일 1",
@@ -543,7 +638,7 @@
       "close_ts": 1798383540,
       "delivery_date": "2027-02-28 00:00",
       "officer": "이규택",
-      "bid_nos": "",
+      "bid_nos": "R26BK01927628",
       "files": [
         {
           "name": "첨부파일 1",
@@ -614,7 +709,7 @@
       "close_ts": 1798556340,
       "delivery_date": "2027-12-31 00:00",
       "officer": "김지은 070-4550-4077",
-      "bid_nos": "",
+      "bid_nos": "R26BK01929516",
       "files": [
         {
           "name": "첨부파일 1",
@@ -877,7 +972,7 @@
       "close_ts": 1798037940,
       "delivery_date": "2027-10-31 00:00",
       "officer": "박은정 043-830-5071",
-      "bid_nos": "",
+      "bid_nos": "R26BK01923254",
       "files": [
         {
           "name": "첨부파일 1",
@@ -971,7 +1066,7 @@
       "close_ts": 1798037940,
       "delivery_date": "2028-02-29 00:00",
       "officer": "한화영 02-6292-5205",
-      "bid_nos": "",
+      "bid_nos": "R26BK01929445",
       "files": [
         {
           "name": "첨부파일 1",
